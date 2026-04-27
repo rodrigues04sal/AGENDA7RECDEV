@@ -11,7 +11,6 @@ namespace MauiAppTempoAgora
         {
             InitializeComponent();
         }
-
         private async void Button_Clicked_Previsao(object sender, EventArgs e)
         {
             try
